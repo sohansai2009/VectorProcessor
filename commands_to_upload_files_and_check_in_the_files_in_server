@@ -1,0 +1,26 @@
+logging into the remote server:
+dalab@dalab:~$ ssh sohansai@184.177.113.165 -p9220
+sohansai@184.177.113.165's password:  #get2spec17K
+
+to transfer files from local machine to server:
+sftp -P9220 sohansai@184.177.113.165
+sohansai@184.177.113.165's password:  #get2spec17K
+
+sftp> put Desktop/VectorProcessor_Finished_Code_Files/VectorProcessor_Finished_Code_Files/Sohan_Files_Modified/vpu_valu.v arails/rv64simd26a/lane/rtl
+
+
+//to checkin
+sohansai@vm220:~/arails/rv64simd26a/lane/rtl$ svn add vpu_valu.v 
+
+
+
+sftp> put /Desktop/VectorProcessor_Finished_Code_Files/VectorProcessor_Finished_Code_Files/Sohan_Files_Modified/vpu_valu.v arails/rv64simd26a/lane/rtl
+
+
+Note:
+use svn add only for the first time when you are adding files to the direcotry
+
+
+for any update you want to make to the existing files, use:
+
+svn commit lane/rtl/vpu_valu.v -m "Updated vpu_valu.v with modified logic"

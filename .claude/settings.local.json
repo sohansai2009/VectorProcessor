@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(iverilog -g2005 -o lane_wrapper_tb.sim lane_wrapper_tb.v lane_wrapper.v vpu_operand_requester.v vpu_operand_queues.v vpu_writeback_queues.v vpu_valu.v vpu_vmul.v vpu_vfpu.v)",
+      "Bash(apt list *)",
+      "Read(//usr/**)",
+      "Read(//opt/**)",
+      "Bash(python3 -c ' *)",
+      "Read(//home/dalab/Desktop/VectorProcessor_Finished_Code_Files/**)"
+    ]
+  }
+}
